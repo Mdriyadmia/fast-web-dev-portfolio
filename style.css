@@ -1,7 +1,11 @@
+/* reset style */
 *{
     padding: 0;
     margin: 0;
     font-family: "Open Sans", sans-serif;
+}
+img{
+    max-width: 100%;
 }
  /* common style. */
    .common-btn{
@@ -12,6 +16,18 @@
     font-size: 22px;
     color: white;
     border: none;
+    cursor: pointer;
+   }
+ /* common style. */
+   .outline-btn{
+    background-color: white;
+    padding: 6px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 22px;
+    color: #FD6E0A;
+    border: 1px solid #FD6E0A;
+    cursor: pointer;
    }
 
 .container{
@@ -47,15 +63,84 @@ ul li a{
 }
 
 /* <!-- hero section styel --> */
-
+.hero-parent-root{
+    background-color: #fff8f3 ;
+}
 .hero-parent{
     display: flex;
     justify-content: space-between;
+    align-items: center;
+
 
 }
 
-.hero-left h2{
-    font-weight: 700px;
-    font-size: 40px;
+.heor-left p{
+    color: #000000;
+    font-size: 45px;
+    font-weight: 600;
+}
+.heor-left p1{
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.heor-left h1{
+    font-weight: bold;
+    font-size: 85px;
+    font-weight: 700;
+    margin-top: 15px; 
+}
+.heor-left-btn-parent{
+    margin-top: 12px;
+
+}
+/* about us css */
+.about-parent{
+    background-color: #fff8f3;
+    margin: 70px auto;
+    border-radius: 10px;
+    padding: 75px;
+    text-align: center;
+}
+
+.about-parent p{
+    margin: 10px 0;
+}
+.about-box-parent{
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.about-box-parent .box{
+    background-color: rgba(205, 175, 119, 0.573);
+    padding: 5px;
+    border-radius: 5px;
+}
+/* what i do us css */
+.what-parent{
+    margin: 60px auto;
+    text-align: center;
+}
+.what-parent p{
+    color: #757575;
+    margin: 10px auto;
+    line-height: 1.8;
+    max-width: 900px;
+    font-size: 18px;
+}
+.what-i-do-card-container{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.what-i-do-card-container .what-i-do-card{
+    border: 1px solid rgb(177, 175, 175);
+    padding: 8px;
+    border-radius: 10px;
+    width: 260px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.1);
 
 }
